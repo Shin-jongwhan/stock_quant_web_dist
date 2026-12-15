@@ -67,6 +67,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- 매매 전략 소개 (2026-12-08 · 12-15 공개) — 게이트 바깥 공개 페이지 -->
+  <url>
+    <loc>https://stockquant.kr/strategy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://stockquant.kr/pricing/</loc>
     <lastmod>2026-08-14</lastmod>
