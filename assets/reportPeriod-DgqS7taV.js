@@ -1,0 +1,1 @@
+const N=11011,s={11013:3,11012:6,11014:9,11011:12};function f(n,o){return!o||o===s[n]?"":` (${o}월)`}function m(n,o,t){const r=n==null?void 0:n[`${o}|${t}`];if(!r)return{nEnd:o*12+s[t]-1,nCover:s[t]};const[a,e]=r[0].split("-").map(Number);return{nEnd:a*12+e-1,nCover:r[1]}}const u=n=>Math.floor(n/12),E=n=>n%12+1;export{N,E as a,f as m,m as r,u as y};
